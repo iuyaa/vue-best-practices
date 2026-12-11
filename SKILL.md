@@ -1,6 +1,6 @@
 ---
 name: vue-best-practices
-description: Use for Vue.js development, review, debugging and testing. Covers .vue files, Vue 3, Composition API, reusable composables, Pinia, Vue Router, Options API, Vue JSX/TSX, SSR and hydration, vue-tsc, Volar, Vite with Vue, Vitest, Vue Test Utils and Playwright for Vue apps.
+description: MUST be used for all Vue.js tasks, including development, review, debugging and testing. Covers .vue files, Vue 3, Composition API, reusable composables, Pinia, Vue Router, Options API, Vue JSX/TSX, SSR and hydration, vue-tsc, Volar, Vite with Vue, Vitest, Vue Test Utils and Playwright for Vue apps.
 license: MIT
 metadata:
   author: github.com/vuejs-ai
